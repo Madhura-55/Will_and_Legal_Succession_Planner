@@ -1,0 +1,79 @@
+[
+  {
+    "id": "CL-DECLARATION",
+    "title": "Declaration and capacity",
+    "topics": "opening declaration testator name age address sound mind free will no coercion capacity last will testament",
+    "basis": ["ISA-59", "ISA-61", "ISA-74"],
+    "template": "I, {testator_name}, aged {testator_age} years, residing at {testator_address}, a {religion} by religion, being of sound mind and acting of my own free will, without any coercion, fraud or undue influence, declare this to be my last Will and Testament."
+  },
+  {
+    "id": "CL-REVOCATION",
+    "title": "Revocation of earlier wills",
+    "topics": "revoke cancel earlier previous former wills codicils testamentary dispositions",
+    "basis": ["ISA-62", "ISA-70"],
+    "template": "I revoke all earlier wills, codicils and other testamentary dispositions made by me, and declare that this Will alone shall take effect on my death."
+  },
+  {
+    "id": "CL-HUF-SHARE",
+    "title": "Hindu Undivided Family property",
+    "topics": "huf hindu undivided family joint family karta coparcener coparcenary ancestral property undivided share mitakshara self-acquired",
+    "basis": ["HSA-30", "HSA-6"],
+    "template": "I am {karta_status} of the Hindu Undivided Family{huf_name_part}. I declare that this Will disposes only of my self-acquired property and of my own undivided share and interest in the coparcenary property of the said family, namely: {huf_assets}. Nothing in this Will affects the shares of the other coparceners."
+  },
+  {
+    "id": "CL-EXECUTOR",
+    "title": "Appointment of executor",
+    "topics": "executor appoint appointment carry out administer estate alternate substitute executor probate powers debts",
+    "basis": ["ISA-222", "ISA-211"],
+    "template": "I appoint {executor_name}{executor_relationship_part} as the sole Executor of this Will.{alternate_part} My Executor shall pay my lawful debts, funeral expenses and the costs of administering my estate out of my estate before distributing it."
+  },
+  {
+    "id": "CL-SPECIFIC-BEQUEST",
+    "title": "Specific bequests",
+    "topics": "specific bequest legacy give particular asset property flat house jewellery account wholly absolutely to one named person",
+    "basis": ["HSA-30", "ISA-74"],
+    "template": "I give the following assets absolutely to the persons named: {specific_bequests}."
+  },
+  {
+    "id": "CL-GENERAL-BEQUEST",
+    "title": "Distribution of the remaining estate",
+    "topics": "general bequest distribution estate shares percentage beneficiaries divide proportion spouse children son daughter nuclear family",
+    "basis": ["HSA-30", "ISA-74"],
+    "template": "I give all my assets that are not specifically given above, namely: {general_assets}, to the following persons in the shares stated: {share_list}."
+  },
+  {
+    "id": "CL-RESIDUARY",
+    "title": "Residuary clause",
+    "topics": "residuary residue rest remainder property not mentioned acquired later after-acquired failed lapsed gift",
+    "basis": ["ISA-102", "ISA-103"],
+    "template": "I give all the rest and residue of my property, of whatever kind and wherever situated, including any property I acquire after the date of this Will and any gift under this Will that fails, to {residuary_text}."
+  },
+  {
+    "id": "CL-GUARDIAN",
+    "title": "Guardian of minor children",
+    "topics": "guardian guardianship minor child children under 18 single parent testamentary guardian custody welfare person",
+    "basis": ["HMGA-9"],
+    "template": "If at my death {minor_names} {minor_verb} still a minor and no natural guardian entitled to act is living and willing to act, I appoint {minor_guardian} as guardian of the person and property of {minor_names}."
+  },
+  {
+    "id": "CL-MINOR-TRUST",
+    "title": "Property of minor beneficiaries",
+    "topics": "minor beneficiary share held in trust until age 18 majority guardian manage maintenance education",
+    "basis": ["HMGA-9"],
+    "template": "Any share to which {minor_names} {minor_verb} entitled under this Will while a minor shall be held and managed by {minor_guardian} for that beneficiary's maintenance, education and benefit, and shall be handed over to that beneficiary on attaining the age of 18 years."
+  },
+  {
+    "id": "CL-SPECIAL-WISHES",
+    "title": "Special wishes",
+    "topics": "special wishes funeral last rites donation charity personal requests instructions",
+    "basis": [],
+    "template": "I record the following wishes, which I request my Executor and family to honour: {special_wishes}"
+  },
+  {
+    "id": "CL-ATTESTATION",
+    "title": "Signature and attestation",
+    "topics": "signature sign attestation witnesses two attesting witnesses presence testator execution",
+    "basis": ["ISA-63"],
+    "template": "I have signed this Will on the date written below in the presence of {witness_1} and {witness_2}, both present at the same time, each of whom has, at my request and in my presence, signed below as an attesting witness."
+  }
+]
